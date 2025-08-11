@@ -18,7 +18,7 @@ https://medium.com/@bijumathewt/github-actions-cron-a-seamless-way-to-orchestrat
 
 # Dashboards
 
-Few dashboards I created using Databricks Dashboard from materialized view
+Few dashboards I created using Databricks Genie from materialized view
 <img width="2388" height="1308" alt="image" src="https://github.com/user-attachments/assets/e136df39-ca8c-47f9-9b92-265e15bc1169" />
 
 
